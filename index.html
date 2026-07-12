@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For Sukanya — A Sky Full of Memories</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOCKED / COUNTDOWN -->
+  <section id="locked">
+    <div id="lockedStars"></div>
+    <p class="eyebrow">a sky is being charted for</p>
+    <h1 class="gateName">Sukanya</h1>
+    <p class="gateSub" id="lockedSub">it opens on 16 July, at midnight</p>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="cBlock"><span id="cDays">00</span><small>days</small></div>
+      <div class="cBlock"><span id="cHours">00</span><small>hours</small></div>
+      <div class="cBlock"><span id="cMins">00</span><small>mins</small></div>
+      <div class="cBlock"><span id="cSecs">00</span><small>secs</small></div>
+    </div>
+  </section>
+
+  <!-- GATE / ENTRY -->
+  <section id="gate">
+    <div id="gateStars"></div>
+    <p class="eyebrow">a constellation, charted for</p>
+    <h1 class="gateName">Sukanya</h1>
+    <p class="gateSub">eight stars. eight memories. one sky.</p>
+    <button id="enterBtn" type="button">
+      <span>Open the sky</span>
+    </button>
+  </section>
+
+  <!-- MAIN EXPERIENCE -->
+  <main id="app" aria-hidden="true">
+    <div id="stars"></div>
+    <div class="nebula">
+      <span class="nebula-blob b1"></span>
+      <span class="nebula-blob b2"></span>
+      <span class="nebula-blob b3"></span>
+      <span class="nebula-blob b4"></span>
+    </div>
+    <div id="shooting"></div>
+    <svg id="constellation" preserveAspectRatio="none"></svg>
+
+    <header class="plaque">
+      <h2>For Sukanya <span aria-hidden="true">✦</span></h2>
+      <p id="count"></p>
+    </header>
+
+    <p class="hint" id="hint">tap a star to open a memory</p>
+
+    <div id="sky"></div>
+
+    <footer class="progress" id="progress" aria-label="Memories discovered"></footer>
+
+    <button id="musicToggle" type="button" aria-label="Play music" aria-pressed="false">
+      <span class="mIcon" aria-hidden="true">♪</span>
+      <span class="mHint" id="musicHint">tap for music</span>
+    </button>
+    <audio id="bgMusic" loop preload="none">
+      <source src="audio/song.mp3" type="audio/mpeg">
+    </audio>
+  </main>
+
+  <!-- MODAL -->
+  <div id="modal" class="hidden" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="backdrop" id="backdrop"></div>
+    <div class="card" id="card">
+      <button class="close" id="closeBtn" aria-label="Close">✕</button>
+      <button class="nav prev" id="prevBtn" aria-label="Previous memory">‹</button>
+      <button class="nav next" id="nextBtn" aria-label="Next memory">›</button>
+      <div id="content"></div>
+    </div>
+  </div>
+
+  <div id="burst"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

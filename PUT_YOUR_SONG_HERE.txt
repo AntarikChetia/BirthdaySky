@@ -1,0 +1,32 @@
+MUSIC FILES — put them all in this "audio" folder.
+
+MAIN AMBIENT TRACK (plays by default when music is on):
+  audio/song.mp3
+
+PER-MEMORY TRACKS (optional — plays only while that memory's modal
+is open, then fades back to the main track when closed):
+  audio/m1.mp3   -> "Anime Chinguuu"
+  audio/m2.mp3   -> "KARD Night"
+  audio/m3.mp3   -> "Favorite Night"
+  audio/m4.mp3   -> "Our Little Secret"
+  audio/m5.mp3   -> "Saraswati Puja"
+  audio/m6.mp3   -> "Little Adventures"
+  audio/m7.mp3   -> "The Achievement"
+  audio/m8.mp3   -> "Under Shiva's Blessing"
+
+FINAL LETTER TRACK:
+  audio/final.mp3
+
+NOTES
+- None of these are required. If a file is missing, that memory
+  will simply keep playing whatever track was already going
+  (usually song.mp3) instead of breaking anything.
+- You don't have to use all 8 -- only add songs for the memories
+  that matter most, and skip the rest.
+- Keep each file small (a 20-40 second clip is plenty, even for a
+  full song trim it down) so the site stays fast on mobile data.
+- To point a memory at a different filename, open script.js, find
+  that memory's block near the top, and change the "song:" value,
+  e.g. song: "audio/my-file-name.mp3"
+- To remove a memory's dedicated song entirely, just delete that
+  memory's "song:" line -- it'll fall back to the main track.
