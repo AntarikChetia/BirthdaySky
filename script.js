@@ -472,7 +472,7 @@
   const music = document.getElementById("bgMusic");
   const musicBtn = document.getElementById("musicToggle");
   const musicHint = document.getElementById("musicHint");
-  const MAIN_TRACK = "audio/song.mp3";
+  const MAIN_TRACK = "song.mp3";
   const TARGET_VOL = 0.5;
   music.volume = 0;
 
