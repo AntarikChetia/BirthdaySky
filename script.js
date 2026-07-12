@@ -7,27 +7,27 @@
      DATA — memories in chronological order (edit freely)
   ------------------------------------------------------------- */
   const memories = [
-    { title: "Our First Meet", img: "images/m1.jpeg", song: "audio/m1.mp3",
+    { title: "Our First Meet", img: "images/m1.jpeg", song: "m1.mp3",
       text: "We finally met. I was two hours late, you waited, we had ramen. It was all worth it" },
-    { title: "KARD Night", img: "images/m2.jpeg", song: "audio/m2.mp3",
+    { title: "KARD Night", img: "images/m2.jpeg", song: "m2.mp3",
       text: "Our first concert together. We sang, danced and made one of our happiest memories. Cheers to more!" },
-    { title: "Favorite Night", img: "images/m3.jpeg", song: "audio/m3.mp3",
+    { title: "Favorite Night", img: "images/m3.jpeg", song: "m3.mp3",
       text: "The cafe night when I realized you are important for me" },
-    { title: "Our Little Secret", img: "images/m4.jpeg", song: "audio/m4.mp3",
+    { title: "Our Little Secret", img: "images/m4.jpeg", song: "m4.mp3",
       text: "A night that we will never forget. And only we know why hehe ;)" },
-    { title: "Saraswati Puja", img: "images/m5.jpeg", song: "audio/m5.mp3",
+    { title: "Saraswati Puja", img: "images/m5.jpeg", song: "m5.mp3",
       text: "Our first Saraswati Puja together. Top Khichdi and Top Outing" },
-    { title: "Little Adventures", img: "images/m6.jpeg", song: "audio/m6.mp3",
+    { title: "Little Adventures", img: "images/m6.jpeg", song: "m6.mp3",
       text: "Our sudden trips to anywhere we want to go creating memories for a lifetime" },
-    { title: "The Achievement", img: "images/m7.jpeg", song: "audio/m7.mp3",
+    { title: "The Achievement", img: "images/m7.jpeg", song: "m7.mp3",
       text: "We worked hard for it and guess what we did it Sukanya. It's time for more..." },
-    { title: "Under Shiva's Blessing", img: "images/m8.jpeg", song: "audio/m8.mp3",
+    { title: "Under Shiva's Blessing", img: "images/m8.jpeg", song: "m8.mp3",
       text: "Our first spiritual journey together. Lord Shiva always blessing and guiding us" },
   ];
 
   const FINAL = {
     title: "Dear Sukanya",
-    song: "audio/final.mp3",
+    song: "final.mp3",
     text: "Life gave me many memories, but some of my favorite ones have you in them. Happy birthday Sukanya — here's to a sky full of many more.",
     sign: "— Antarik"
   };
